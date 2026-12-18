@@ -1,0 +1,499 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.hero {
+  position: relative;
+  min-height: clamp(660px, 100svh, 850px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: $space-20 $space-4 $space-16;
+  background-color: $color-bg-primary;
+
+  @include tablet {
+    min-height: 680px;
+    padding: $space-20 $space-4 $space-12;
+  }
+
+  @include mobile {
+    min-height: 620px;
+    padding: 5.5rem $space-4 3.5rem;
+  }
+
+  // Background floating cards stage
+  &__cards {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: $z-cards;
+  }
+
+  &__card {
+    position: absolute;
+    width: 162px;
+    aspect-ratio: 1 / 1;
+    padding: 7px;
+    border-radius: $radius-xl;
+    background-color: $color-bg-bezel;
+    border: 1px solid $color-border-bezel;
+    box-shadow: $shadow-bezel;
+    pointer-events: auto;
+    cursor: pointer;
+    transition:
+      transform $transition-base,
+      box-shadow $transition-base,
+      border-color $transition-base;
+    animation: heroFloat 7s ease-in-out infinite;
+
+    &:hover {
+      z-index: $z-content + 2;
+      border-color: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.72);
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    // Desktop placements matching Luma's symmetrical outer ring
+    &--top-center {
+      width: 184px;
+      top: -68px;
+      left: 50%;
+      margin-left: -175px;
+      animation-delay: -0.5s;
+
+      @include desktop-sm {
+        width: 156px;
+        margin-left: -120px;
+      }
+
+      @include tablet {
+        width: 124px;
+        top: -42px;
+        margin-left: -62px;
+      }
+
+      @include mobile {
+        width: 96px;
+        top: -42px;
+        left: 50%;
+        margin-left: -48px;
+      }
+    }
+
+    &--top-left {
+      width: 144px;
+      top: 70px;
+      left: 14%;
+      animation-delay: -1.4s;
+
+      @include desktop-sm {
+        left: 7%;
+        width: 130px;
+      }
+
+      @include tablet {
+        width: 104px;
+        top: 64px;
+        left: 4%;
+      }
+
+      @include mobile {
+        width: 82px;
+        top: 56px;
+        left: -18px;
+      }
+    }
+
+    &--mid-left-outer {
+      width: 112px;
+      top: 230px;
+      left: 4%;
+      animation-delay: -2.2s;
+
+      @include desktop-sm {
+        left: 1.5%;
+        width: 100px;
+      }
+
+      @include tablet {
+        width: 86px;
+        top: 215px;
+        left: -18px;
+      }
+
+      @include mobile {
+        display: none;
+      }
+    }
+
+    &--mid-left-inner {
+      width: 170px;
+      top: 374px;
+      left: 9.5%;
+      animation-delay: -3.1s;
+
+      @include desktop-sm {
+        width: 142px;
+        left: 4%;
+      }
+
+      @include tablet {
+        width: 112px;
+        top: 350px;
+        left: -10px;
+      }
+
+      @include mobile {
+        display: none;
+      }
+    }
+
+    &--bottom-left-outer {
+      width: 176px;
+      bottom: 24px;
+      left: -42px;
+      animation-delay: -4s;
+
+      @include desktop-sm {
+        width: 146px;
+      }
+
+      @include tablet {
+        width: 112px;
+        bottom: 16px;
+        left: -34px;
+      }
+
+      @include mobile {
+        width: 90px;
+        bottom: -8px;
+        left: -16px;
+      }
+    }
+
+    &--bottom-left-inner {
+      width: 160px;
+      bottom: 24px;
+      left: 20.5%;
+      animation-delay: -1.8s;
+
+      @include desktop-sm {
+        width: 136px;
+        left: 17%;
+      }
+
+      @include tablet {
+        width: 108px;
+        bottom: 16px;
+        left: 16%;
+      }
+
+      @include mobile {
+        width: 92px;
+        bottom: -14px;
+        left: 26%;
+      }
+    }
+
+    &--top-right {
+      width: 158px;
+      top: 40px;
+      right: 17%;
+      animation-delay: -2.6s;
+
+      @include desktop-sm {
+        width: 138px;
+        right: 9%;
+      }
+
+      @include tablet {
+        width: 106px;
+        top: 56px;
+        right: 5%;
+      }
+
+      @include mobile {
+        width: 82px;
+        top: 52px;
+        right: -16px;
+      }
+    }
+
+    &--mid-right-outer {
+      width: 140px;
+      top: 215px;
+      right: 3.5%;
+      animation-delay: -3.6s;
+
+      @include desktop-sm {
+        width: 120px;
+        right: 1%;
+      }
+
+      @include tablet {
+        width: 96px;
+        top: 206px;
+        right: -18px;
+      }
+
+      @include mobile {
+        display: none;
+      }
+    }
+
+    &--mid-right-inner {
+      width: 126px;
+      top: 382px;
+      right: 19%;
+      animation-delay: -0.9s;
+
+      @include desktop-sm {
+        width: 110px;
+        right: 11%;
+      }
+
+      @include tablet {
+        width: 94px;
+        top: 344px;
+        right: 2%;
+      }
+
+      @include mobile {
+        display: none;
+      }
+    }
+
+    &--bottom-right {
+      width: 166px;
+      bottom: 84px;
+      right: 7%;
+      animation-delay: -4.8s;
+
+      @include desktop-sm {
+        width: 138px;
+        right: 2%;
+      }
+
+      @include tablet {
+        width: 108px;
+        bottom: 66px;
+        right: -14px;
+      }
+
+      @include mobile {
+        width: 92px;
+        bottom: -12px;
+        right: -12px;
+      }
+    }
+
+    &--bottom-center-right {
+      width: 184px;
+      bottom: -36px;
+      right: 28%;
+      animation-delay: -5.4s;
+
+      @include desktop-sm {
+        width: 152px;
+        right: 24%;
+      }
+
+      @include tablet {
+        width: 116px;
+        bottom: -24px;
+        right: 22%;
+      }
+
+      @include mobile {
+        width: 94px;
+        bottom: -22px;
+        right: 26%;
+      }
+    }
+  }
+
+  // Smooth fade-out at bottom of hero stage
+  &__bottom-fade {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 150px;
+    pointer-events: none;
+    z-index: $z-overlay;
+    background: linear-gradient(
+      to bottom,
+      rgba(21, 21, 21, 0) 0%,
+      rgba(21, 21, 21, 0.85) 68%,
+      $color-bg-primary 100%
+    );
+
+    @include mobile {
+      height: 110px;
+    }
+  }
+
+  // Central copy & CTAs
+  &__content {
+    position: relative;
+    z-index: $z-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 540px;
+  }
+
+  &__wordmark {
+    color: $color-text-secondary;
+    font-size: 1.55rem;
+    margin-bottom: $space-4;
+
+    @include mobile {
+      font-size: 1.3rem;
+      margin-bottom: $space-3;
+    }
+  }
+
+  &__title {
+    margin: 0 0 $space-5;
+    font-size: $font-size-hero;
+    font-weight: $font-weight-semibold;
+    line-height: $line-height-hero;
+    letter-spacing: $letter-spacing-hero;
+    color: $color-text-primary;
+
+    @include desktop-sm {
+      font-size: $font-size-hero-lg;
+    }
+
+    @include tablet {
+      font-size: $font-size-hero-tablet;
+    }
+
+    @include mobile {
+      font-size: $font-size-hero-mobile;
+      margin-bottom: $space-4;
+    }
+
+    @include small-mobile {
+      font-size: $font-size-hero-xs;
+    }
+  }
+
+  &__title-gradient {
+    @include gradient-text($gradient-brand);
+    display: inline-block;
+    padding-bottom: 0.06em;
+  }
+
+  &__subtitle {
+    margin: 0 0 $space-6;
+    max-width: 440px;
+    font-size: $font-size-md;
+    line-height: $line-height-normal;
+    color: $color-text-secondary;
+
+    @include mobile {
+      font-size: $font-size-base;
+      max-width: 340px;
+      margin-bottom: $space-5;
+    }
+  }
+
+  &__inline-link {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: $color-text-secondary;
+    cursor: pointer;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba(255, 255, 255, 0.34);
+    transition: color $transition-fast, text-decoration-color $transition-fast;
+
+    &--green:hover {
+      color: $color-accent-green;
+      text-decoration-color: $color-accent-green;
+    }
+
+    &--pink:hover {
+      color: $color-accent-pink;
+      text-decoration-color: $color-accent-pink;
+    }
+
+    &--blue:hover {
+      color: $color-accent-blue;
+      text-decoration-color: $color-accent-blue;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-4;
+  }
+
+  &__cta-primary {
+    @include pill-button;
+    padding: 0.875rem 1.75rem;
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    background-color: $color-bg-white;
+    color: $color-text-inverse;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+
+    &:hover {
+      background-color: $color-bg-white-hover;
+      transform: translateY(-1px);
+    }
+
+    @include mobile {
+      padding: 0.78rem 1.45rem;
+      font-size: $font-size-base;
+    }
+  }
+
+  &__cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+    font-size: $font-size-base;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+    text-decoration: none;
+    transition: color $transition-fast, transform $transition-fast;
+
+    &:hover {
+      color: $color-text-primary;
+
+      svg {
+        transform: translateX(3px);
+      }
+    }
+
+    svg {
+      transition: transform $transition-fast;
+    }
+  }
+}

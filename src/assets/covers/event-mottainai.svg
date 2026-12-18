@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="motbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="16" fill="url(#motbg)"/>
+  <path d="M120 30 Q180 60 154 128 Q198 158 148 212" fill="none" stroke="#86efac" stroke-width="14" stroke-linecap="round" opacity="0.5"/>
+  <text x="34" y="54" fill="#ffffff" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26">Một</text>
+  <text x="34" y="80" fill="#ffffff" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="24">tay nải</text>
+  <text x="34" y="106" fill="#dcfce7" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26">Xanh</text>
+  <!-- Cute gift tree bubbles -->
+  <circle cx="164" cy="76" r="20" fill="#fef08a"/>
+  <circle cx="144" cy="116" r="18" fill="#fbcfe8"/>
+  <circle cx="182" cy="138" r="20" fill="#bae6fd"/>
+  <!-- Eco tote bag -->
+  <path d="M68 146 L124 146 L132 212 L60 212 Z" fill="#ffffff"/>
+  <path d="M82 146 C82 126 110 126 110 146" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="96" cy="178" r="12" fill="#22c55e"/>
+</svg>

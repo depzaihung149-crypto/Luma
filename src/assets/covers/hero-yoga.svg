@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="yogabg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#yogabg)"/>
+  <circle cx="120" cy="112" r="54" fill="#fef08a" opacity="0.35"/>
+  <text x="120" y="54" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="34" letter-spacing="1">BREATHE</text>
+  <!-- Meditation silhouette -->
+  <circle cx="120" cy="96" r="12" fill="#431407"/>
+  <path d="M120 110 C102 122 92 142 82 162 L158 162 C148 142 138 122 120 110 Z" fill="#431407"/>
+  <path d="M84 162 C104 176 136 176 156 162" fill="#431407"/>
+  <text x="120" y="200" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="14" letter-spacing="1">YOGA SESSION</text>
+  <text x="120" y="216" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-weight="500" font-size="10" letter-spacing="1.5">WITH MIRANDA</text>
+</svg>

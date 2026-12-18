@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="20" fill="#f3d6d8"/>
+  <text x="136" y="42" text-anchor="middle" fill="#b93829" font-family="Georgia, serif" font-style="italic" font-size="16">let's have a</text>
+  <text x="120" y="76" text-anchor="middle" fill="#c0392b" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="38">Brunch</text>
+  <text x="120" y="96" text-anchor="middle" fill="#a84338" font-family="Inter, sans-serif" font-size="10" letter-spacing="0.8">Good food &amp; friends</text>
+  <!-- Plate -->
+  <circle cx="120" cy="176" r="72" fill="#ffffff" stroke="#e5b8bc" stroke-width="3"/>
+  <circle cx="120" cy="176" r="56" fill="#fafafa"/>
+  <!-- Toast -->
+  <rect x="78" y="138" width="44" height="46" rx="8" fill="#d99b52" stroke="#a66b28" stroke-width="2" transform="rotate(-12 100 161)"/>
+  <!-- Sunny egg -->
+  <path d="M114 152 C132 142 158 152 154 172 C150 190 124 196 112 182 C102 170 104 156 114 152 Z" fill="#ffffff" stroke="#ececec" stroke-width="2"/>
+  <circle cx="132" cy="168" r="12" fill="#fbbf24"/>
+  <!-- Berries & garnish -->
+  <circle cx="92" cy="186" r="6" fill="#be123c"/>
+  <circle cx="104" cy="194" r="5" fill="#4f46e5"/>
+  <circle cx="152" cy="188" r="6" fill="#be123c"/>
+  <ellipse cx="144" cy="144" rx="14" ry="6" fill="#22c55e" transform="rotate(25 144 144)"/>
+</svg>

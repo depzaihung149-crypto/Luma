@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="nybg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="16" fill="url(#nybg)"/>
+  <circle cx="120" cy="108" r="56" fill="#fbbf24" opacity="0.9"/>
+  <text x="120" y="116" text-anchor="middle" fill="#1f112b" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26">Rooftop</text>
+  <text x="120" y="206" text-anchor="middle" fill="#ede9fe" font-family="Inter, sans-serif" font-weight="600" font-size="12">SOHO · JAZZ &amp; VINYL</text>
+</svg>

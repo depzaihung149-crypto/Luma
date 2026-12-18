@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="22" fill="#232325" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="60" cy="60" r="38" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <rect x="40" y="48" width="40" height="24" rx="4" fill="#d4d4d8"/>
+  <line x1="60" y1="48" x2="60" y2="72" stroke="#232325" stroke-width="2"/>
+  <text x="60" y="34" text-anchor="middle" fill="#a1a1aa" font-family="Inter, sans-serif" font-weight="600" font-size="8" letter-spacing="2">READING</text>
+  <text x="60" y="94" text-anchor="middle" fill="#a1a1aa" font-family="Inter, sans-serif" font-weight="600" font-size="8" letter-spacing="2">RHYTHMS</text>
+</svg>

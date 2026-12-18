@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="16" fill="#f4f4f5"/>
+  <rect width="240" height="42" fill="#18181b"/>
+  <text x="20" y="26" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="11" letter-spacing="1">AGENTIQ.CLUB</text>
+  <text x="20" y="76" fill="#18181b" font-family="Inter, sans-serif" font-weight="700" font-size="18">Building with</text>
+  <text x="20" y="98" fill="#18181b" font-family="Inter, sans-serif" font-weight="700" font-size="18">Decision Models</text>
+  <!-- Geometric cube icon -->
+  <polygon points="175,92 208,110 208,148 175,166 142,148 142,110" fill="none" stroke="#18181b" stroke-width="5"/>
+  <polyline points="142,110 175,128 208,110" fill="none" stroke="#18181b" stroke-width="5"/>
+  <line x1="175" y1="128" x2="175" y2="166" stroke="#18181b" stroke-width="5"/>
+  <circle cx="152" cy="182" r="24" fill="#dc2626"/>
+  <rect x="20" y="186" width="84" height="24" rx="12" fill="#e4e4e7"/>
+  <text x="62" y="202" text-anchor="middle" fill="#18181b" font-family="Inter, sans-serif" font-weight="600" font-size="10">3-5 PM · Saigon</text>
+</svg>

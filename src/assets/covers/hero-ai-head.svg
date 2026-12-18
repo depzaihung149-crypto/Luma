@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="glow" cx="55%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050b18" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="#050b18"/>
+  <rect width="240" height="240" rx="20" fill="url(#glow)"/>
+  <!-- Stylized glowing AI profile -->
+  <path d="M98 205 C96 178 86 168 74 150 C60 128 60 88 80 64 C98 42 132 38 156 56 C172 68 174 88 184 102 L192 114 L182 122 C182 130 184 136 178 142 C174 146 176 156 166 160 C154 164 142 162 136 172 L134 205 Z"
+        fill="none" stroke="#60a5fa" stroke-width="2" opacity="0.85"/>
+  <!-- Neural mesh lines -->
+  <g stroke="#7dd3fc" stroke-width="1.2" opacity="0.55">
+    <line x1="95" y1="80" x2="132" y2="68"/>
+    <line x1="132" y1="68" x2="160" y2="92"/>
+    <line x1="95" y1="80" x2="115" y2="112"/>
+    <line x1="115" y1="112" x2="160" y2="92"/>
+    <line x1="115" y1="112" x2="145" y2="134"/>
+    <line x1="88" y1="125" x2="115" y2="112"/>
+    <line x1="88" y1="125" x2="118" y2="152"/>
+    <line x1="118" y1="152" x2="145" y2="134"/>
+  </g>
+  <g fill="#bae6fd">
+    <circle cx="95" cy="80" r="3"/>
+    <circle cx="132" cy="68" r="3.5"/>
+    <circle cx="160" cy="92" r="3"/>
+    <circle cx="115" cy="112" r="4"/>
+    <circle cx="88" cy="125" r="2.5"/>
+    <circle cx="145" cy="134" r="3"/>
+    <circle cx="118" cy="152" r="2.8"/>
+    <circle cx="152" cy="110" r="2"/>
+  </g>
+</svg>

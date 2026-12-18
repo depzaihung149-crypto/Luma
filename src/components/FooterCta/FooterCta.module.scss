@@ -1,0 +1,98 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.footer-cta {
+  position: relative;
+  overflow: hidden;
+  padding: $space-24 $space-4 $space-20;
+  text-align: center;
+
+  @include tablet {
+    padding: $space-20 $space-4 $space-16;
+  }
+
+  @include mobile {
+    padding: $space-16 $space-4 $space-12;
+  }
+
+  &__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 120px, #000 100%);
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 120px,
+      #000 100%
+    );
+  }
+
+  &__content {
+    position: relative;
+    z-index: $z-content;
+    @include container;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__title {
+    margin: 0 0 $space-6;
+    max-width: 680px;
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-tight;
+    letter-spacing: $letter-spacing-heading;
+    @include gradient-text($gradient-footer-cta);
+
+    @include tablet {
+      font-size: $font-size-2xl-tablet;
+      max-width: 540px;
+    }
+
+    @include mobile {
+      font-size: $font-size-2xl-mobile;
+      max-width: 340px;
+      margin-bottom: $space-5;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: $space-3;
+  }
+
+  &__btn {
+    @include pill-button;
+    padding: 0.6875rem 1.375rem;
+    font-size: $font-size-base;
+
+    &--outline {
+      color: $color-text-primary;
+      background-color: rgba(21, 21, 21, 0.72);
+      border-color: $color-border-outline-btn;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: $color-text-primary;
+      }
+    }
+
+    &--subtle {
+      color: $color-text-secondary;
+      background-color: $color-bg-pill-dark;
+      border-color: transparent;
+
+      &:hover {
+        color: $color-text-primary;
+        background-color: $color-bg-pill-dark-hover;
+      }
+    }
+  }
+}

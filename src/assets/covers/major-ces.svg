@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="22" fill="#17276c"/>
+  <circle cx="34" cy="60" r="10" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <text x="72" y="69" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="28" letter-spacing="-1">CES</text>
+</svg>

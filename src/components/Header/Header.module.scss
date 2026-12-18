@@ -1,0 +1,72 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: $z-header;
+  padding: $space-4 $space-6;
+  pointer-events: none;
+
+  @include tablet {
+    padding: $space-4 $space-5;
+  }
+
+  @include mobile {
+    padding: $space-3 $space-4;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &__brand {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: $color-text-secondary;
+    text-decoration: none;
+    border-radius: $radius-full;
+    transition: color $transition-fast, transform $transition-fast;
+
+    &:hover {
+      color: $color-text-primary;
+      transform: scale(1.08);
+    }
+  }
+
+  &__brand-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  &__signin-btn {
+    pointer-events: auto;
+    @include pill-button;
+    padding: 0.4375rem 0.9375rem;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: rgba(255, 255, 255, 0.88);
+    background-color: rgba(36, 36, 38, 0.9);
+    border-color: rgba(255, 255, 255, 0.12);
+
+    &:hover {
+      background-color: rgba(54, 54, 58, 0.96);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: $color-text-primary;
+    }
+
+    @include mobile {
+      padding: 0.375rem 0.8125rem;
+      font-size: $font-size-xs;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="runbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e4f244"/>
+      <stop offset="60%" stop-color="#9db83a"/>
+      <stop offset="100%" stop-color="#3a4c5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#runbg)"/>
+  <!-- Track lanes -->
+  <path d="M0 190 Q120 156 240 190" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <path d="M0 212 Q120 176 240 212" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+  <!-- Runner silhouettes -->
+  <g fill="#27323f" opacity="0.88">
+    <circle cx="88" cy="52" r="12"/>
+    <path d="M84 68 L74 106 L54 128 M84 68 L104 94 L122 86 M74 106 L96 142 L112 168 M74 106 L56 144" stroke="#27323f" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <circle cx="152" cy="46" r="11"/>
+    <path d="M148 60 L140 96 L124 118 M148 60 L166 84 L180 76 M140 96 L160 132 L174 156 M140 96 L126 132" stroke="#27323f" stroke-width="10" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="120" y="172" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="36" letter-spacing="-1">LET'S</text>
+  <text x="120" y="210" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="40" letter-spacing="-1">RUN</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="hackbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="16" fill="url(#hackbg)"/>
+  <text x="20" y="30" fill="#2563eb" font-family="Inter, sans-serif" font-weight="700" font-size="10">MEXC Foundation × Nghiên AI</text>
+  <text x="120" y="96" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-style="italic" font-weight="800" font-size="32">Hackathon</text>
+  <rect x="34" y="106" width="172" height="36" rx="8" fill="#0284c7"/>
+  <text x="120" y="131" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="22">không khó!</text>
+  <text x="120" y="162" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">Ứng dụng AI trong Hackathon</text>
+  <rect x="18" y="192" width="110" height="24" rx="12" fill="#1d4ed8"/>
+  <text x="73" y="208" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="600" font-size="10">Nghiên Connect #7</text>
+  <text x="218" y="208" text-anchor="end" fill="#1e3a8a" font-family="Inter, sans-serif" font-weight="600" font-size="10">09:00 · TP.HCM</text>
+</svg>

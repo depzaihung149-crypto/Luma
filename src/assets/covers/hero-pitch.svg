@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="pitchbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5f27a"/>
+      <stop offset="55%" stop-color="#76c893"/>
+      <stop offset="100%" stop-color="#2a6f97"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#pitchbg)"/>
+  <text x="120" y="54" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-weight="800" font-size="30" letter-spacing="-0.5">PITCH</text>
+  <text x="120" y="79" text-anchor="middle" fill="#e11d48" font-family="Inter, sans-serif" font-weight="700" font-size="18">YOUR</text>
+  <text x="120" y="210" text-anchor="middle" fill="#fde047" font-family="Inter, sans-serif" font-weight="800" font-size="36" letter-spacing="2">IDEA</text>
+  <!-- Megaphone -->
+  <g transform="rotate(-18 120 134)">
+    <polygon points="75,124 156,96 156,164 75,138" fill="#0ea5e9" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="156" cy="130" rx="10" ry="34" fill="#fb7185" stroke="#1e293b" stroke-width="4"/>
+    <rect x="86" y="138" width="14" height="30" rx="4" fill="#f43f5e" stroke="#1e293b" stroke-width="3.5"/>
+  </g>
+</svg>

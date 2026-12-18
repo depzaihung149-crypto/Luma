@@ -1,0 +1,170 @@
+@use './variables' as *;
+
+// =============================================================================
+// Responsive Mixins (Mobile, Tablet, Desktop)
+// =============================================================================
+
+@mixin respond-to($device) {
+  @if $device == xs {
+    @media (max-width: #{$bp-xs}) {
+      @content;
+    }
+  } @else if $device == mobile {
+    @media (max-width: #{$bp-mobile}) {
+      @content;
+    }
+  } @else if $device == tablet {
+    @media (max-width: #{$bp-tablet}) {
+      @content;
+    }
+  } @else if $device == tablet-only {
+    @media (min-width: #{$bp-mobile + 1px}) and (max-width: #{$bp-tablet}) {
+      @content;
+    }
+  } @else if $device == desktop-sm {
+    @media (max-width: #{$bp-desktop-sm}) {
+      @content;
+    }
+  } @else if $device == desktop {
+    @media (min-width: #{$bp-tablet + 1px}) {
+      @content;
+    }
+  } @else {
+    @error "Unknown breakpoint `#{$device}`. Use: xs, mobile, tablet, tablet-only, desktop-sm, desktop.";
+  }
+}
+
+@mixin small-mobile {
+  @include respond-to(xs) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @include respond-to(mobile) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @include respond-to(tablet) {
+    @content;
+  }
+}
+
+@mixin tablet-only {
+  @include respond-to(tablet-only) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @include respond-to(desktop) {
+    @content;
+  }
+}
+
+@mixin desktop-sm {
+  @include respond-to(desktop-sm) {
+    @content;
+  }
+}
+
+// =============================================================================
+// Layout & Typography Helper Mixins
+// =============================================================================
+
+@mixin container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin-inline: auto;
+  padding-inline: $container-padding-desktop;
+
+  @include mobile {
+    padding-inline: $container-padding-mobile;
+  }
+}
+
+@mixin section-heading {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  letter-spacing: $letter-spacing-heading;
+  color: $color-text-primary;
+  margin: 0 0 $space-4;
+
+  @include mobile {
+    font-size: $font-size-lg;
+    margin-bottom: $space-3;
+  }
+}
+
+@mixin gradient-text($gradient: $gradient-brand) {
+  background: $gradient;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+@mixin text-clamp($lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin flex-center($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin pill-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  border-radius: $radius-pill;
+  font-family: $font-family-sans;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  border: 1px solid transparent;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast,
+    box-shadow $transition-fast;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+@mixin hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@mixin horizontal-carousel-mobile {
+  @include mobile {
+    display: flex;
+    gap: $space-3;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: $container-padding-mobile;
+    margin-inline: -$container-padding-mobile;
+    padding-inline: $container-padding-mobile;
+    padding-bottom: $space-2;
+    @include hide-scrollbar;
+  }
+}

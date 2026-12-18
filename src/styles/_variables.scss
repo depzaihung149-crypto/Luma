@@ -1,0 +1,164 @@
+// =============================================================================
+// Design Tokens — Luma Design System
+// =============================================================================
+
+// Colors: Surfaces & Backgrounds
+$color-bg-primary: #151515;
+$color-bg-secondary: #1b1b1d;
+$color-bg-elevated: #202022;
+$color-bg-card: rgba(255, 255, 255, 0.032);
+$color-bg-card-hover: rgba(255, 255, 255, 0.062);
+$color-bg-bezel: rgba(34, 34, 36, 0.88);
+$color-bg-popover: rgba(30, 30, 32, 0.92);
+$color-bg-pill-dark: rgba(255, 255, 255, 0.09);
+$color-bg-pill-dark-hover: rgba(255, 255, 255, 0.16);
+$color-bg-white: #ffffff;
+$color-bg-white-hover: #eaeaea;
+$color-bg-modal-backdrop: rgba(10, 10, 12, 0.75);
+
+// Colors: Text
+$color-text-primary: #ffffff;
+$color-text-secondary: rgba(255, 255, 255, 0.68);
+$color-text-tertiary: rgba(255, 255, 255, 0.48);
+$color-text-muted: rgba(255, 255, 255, 0.34);
+$color-text-inverse: #151515;
+
+// Colors: Borders & Dividers
+$color-border-subtle: rgba(255, 255, 255, 0.075);
+$color-border-card: rgba(255, 255, 255, 0.1);
+$color-border-divider: rgba(255, 255, 255, 0.11);
+$color-border-outline-btn: rgba(255, 255, 255, 0.48);
+$color-border-bezel: rgba(255, 255, 255, 0.09);
+
+// Colors: Brand & Accents
+$color-accent-coral: #ef6e58;
+$color-accent-coral-hover: #f78470;
+$color-accent-coral-bg: rgba(239, 110, 88, 0.14);
+$color-accent-green: #52c46c;
+$color-accent-pink: #eb3678;
+$color-accent-blue: #4f8ef7;
+
+$gradient-brand: linear-gradient(
+  100deg,
+  #ba50e8 0%,
+  #e9286d 36%,
+  #f26c27 54%,
+  #eaad24 82%
+);
+$gradient-footer-cta: linear-gradient(
+  92deg,
+  #a94ee8 0%,
+  #ea2a70 35%,
+  #f26f27 65%,
+  #eab124 98%
+);
+
+// Colors: Category Accents
+$color-cat-family: #ae6bcf;
+$color-cat-books: #d5ad37;
+$color-cat-games: #c58324;
+$color-cat-tech: #6b8bf5;
+$color-cat-food: #d58530;
+$color-cat-ai: #e4639c;
+$color-cat-running: #87a747;
+$color-cat-arts: #b2aa35;
+$color-cat-climate: #55ad50;
+$color-cat-fitness: #3ca9da;
+$color-cat-wellness: #4ab5c4;
+$color-cat-crypto: #8b74e8;
+
+// Typography
+$font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+  Helvetica, Arial, sans-serif;
+
+$font-size-xs: 0.75rem;       // 12px
+$font-size-sm: 0.8125rem;     // 13px
+$font-size-md-sm: 0.875rem;   // 14px
+$font-size-base: 0.9375rem;   // 15px
+$font-size-md: 1rem;          // 16px
+$font-size-lg: 1.125rem;      // 18px
+$font-size-xl: 1.375rem;      // 22px
+$font-size-2xl: 2.5rem;       // 40px
+$font-size-2xl-tablet: 2rem;  // 32px
+$font-size-2xl-mobile: 1.625rem; // 26px
+
+$font-size-hero: 5rem;          // 80px
+$font-size-hero-lg: 4.375rem;   // 70px
+$font-size-hero-tablet: 3.75rem; // 60px
+$font-size-hero-mobile: 2.875rem; // 46px
+$font-size-hero-xs: 2.375rem;   // 38px
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$line-height-hero: 0.94;
+$line-height-tight: 1.2;
+$line-height-snug: 1.32;
+$line-height-normal: 1.48;
+
+$letter-spacing-hero: -0.025em;
+$letter-spacing-heading: -0.02em;
+$letter-spacing-tight: -0.01em;
+
+// Spacing Scale
+$space-1: 0.25rem;   // 4px
+$space-2: 0.5rem;    // 8px
+$space-3: 0.75rem;   // 12px
+$space-4: 1rem;      // 16px
+$space-5: 1.25rem;   // 20px
+$space-6: 1.5rem;    // 24px
+$space-8: 2rem;      // 32px
+$space-10: 2.5rem;   // 40px
+$space-12: 3rem;     // 48px
+$space-16: 4rem;     // 64px
+$space-20: 5rem;     // 80px
+$space-24: 6rem;     // 96px
+
+// Layout & Container
+$container-max-width: 1000px;
+$container-padding-desktop: 1.5rem;
+$container-padding-mobile: 1rem;
+$section-gap-desktop: 3.75rem;
+$section-gap-tablet: 3rem;
+$section-gap-mobile: 2.5rem;
+
+// Border Radii
+$radius-xs: 6px;
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-xl: 20px;
+$radius-2xl: 24px;
+$radius-pill: 100px;
+$radius-full: 50%;
+
+// Shadows & Effects
+$shadow-bezel: 0 20px 50px rgba(0, 0, 0, 0.55),
+  0 0 0 1px rgba(255, 255, 255, 0.08);
+$shadow-popover: 0 24px 64px rgba(0, 0, 0, 0.7),
+  0 0 0 1px rgba(255, 255, 255, 0.12);
+$shadow-modal: 0 28px 80px rgba(0, 0, 0, 0.78),
+  0 0 0 1px rgba(255, 255, 255, 0.12);
+$backdrop-blur: blur(18px);
+
+// Transitions
+$transition-fast: 150ms cubic-bezier(0.22, 1, 0.36, 1);
+$transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+$transition-slow: 420ms cubic-bezier(0.22, 1, 0.36, 1);
+
+// Z-index Layers
+$z-base: 1;
+$z-cards: 2;
+$z-overlay: 5;
+$z-content: 10;
+$z-header: 20;
+$z-popover: 40;
+$z-modal: 100;
+
+// Responsive Breakpoints (Mobile / Tablet / Desktop)
+$bp-xs: 450px;
+$bp-mobile: 650px;
+$bp-tablet: 900px;
+$bp-desktop-sm: 1120px;

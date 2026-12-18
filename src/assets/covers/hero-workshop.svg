@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="20" fill="#a89cf2"/>
+  <!-- Sketch lines & lightning -->
+  <path d="M52 55 L82 40 L74 68 L98 58" fill="none" stroke="#18181b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 48 C186 42 198 60 184 74" fill="none" stroke="#18181b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Creative character -->
+  <circle cx="122" cy="82" r="24" fill="#d8d4ff" stroke="#18181b" stroke-width="4"/>
+  <path d="M112 78 Q117 72 122 78 M128 78 Q133 72 138 78" fill="none" stroke="#18181b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M115 92 Q125 99 135 90" fill="none" stroke="#18181b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M84 152 C88 118 156 118 160 152" fill="#e9e6ff" stroke="#18181b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Giant pencil -->
+  <g transform="rotate(-24 142 115)">
+    <rect x="132" y="54" width="20" height="92" rx="4" fill="#fde047" stroke="#18181b" stroke-width="3.5"/>
+    <polygon points="132,146 152,146 142,166" fill="#fef3c7" stroke="#18181b" stroke-width="3.5"/>
+  </g>
+  <!-- Bottom pill label -->
+  <rect x="24" y="176" width="192" height="40" rx="20" fill="#18181b"/>
+  <text x="120" y="202" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="20" letter-spacing="1.5">WORKSHOP</text>
+</svg>

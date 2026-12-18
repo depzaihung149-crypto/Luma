@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="22" fill="#ffffff"/>
+  <circle cx="38" cy="40" r="10" fill="none" stroke="#3b82f6" stroke-width="4.5"/>
+  <circle cx="60" cy="40" r="10" fill="none" stroke="#ec4899" stroke-width="4.5"/>
+  <circle cx="82" cy="40" r="10" fill="none" stroke="#a855f7" stroke-width="4.5"/>
+  <text x="60" y="74" text-anchor="middle" fill="#18181b" font-family="Inter, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.5">BUILD</text>
+  <text x="60" y="94" text-anchor="middle" fill="#18181b" font-family="Inter, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.5">CLUB</text>
+</svg>

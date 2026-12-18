@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="tokbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="16" fill="url(#tokbg)"/>
+  <circle cx="120" cy="108" r="52" fill="#f43f5e" opacity="0.85"/>
+  <text x="120" y="114" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="22">TOKYO</text>
+  <text x="120" y="136" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-weight="600" font-size="12">DESIGN SYSTEMS</text>
+  <text x="120" y="206" text-anchor="middle" fill="#fbcfe8" font-family="Inter, sans-serif" font-weight="600" font-size="11">SHIBUYA · NIGHT SESSION</text>
+</svg>

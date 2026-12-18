@@ -1,0 +1,55 @@
+@use './variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: $color-bg-primary;
+  color: $color-text-primary;
+  font-family: $font-family-sans;
+  font-size: 16px;
+  line-height: $line-height-normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: $color-bg-primary;
+  color: $color-text-primary;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid $color-accent-coral;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: rgba(235, 54, 120, 0.35);
+  color: $color-text-primary;
+}

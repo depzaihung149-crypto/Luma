@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="xmasbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="16" fill="url(#xmasbg)"/>
+  <polygon points="120,38 72,126 168,126" fill="#10b981"/>
+  <polygon points="120,76 62,168 178,168" fill="#059669"/>
+  <rect x="110" y="168" width="20" height="24" fill="#78350f"/>
+  <circle cx="120" cy="36" r="8" fill="#fde047"/>
+  <circle cx="104" cy="108" r="6" fill="#ef4444"/>
+  <circle cx="138" cy="136" r="6" fill="#facc15"/>
+  <circle cx="96" cy="148" r="6" fill="#38bdf8"/>
+  <text x="120" y="214" text-anchor="middle" fill="#ecfdf5" font-family="Inter, sans-serif" font-weight="700" font-size="13">FRC SGN · Secret Santa</text>
+</svg>

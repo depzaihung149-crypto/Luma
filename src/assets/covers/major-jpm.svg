@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="22" fill="#f8fafc"/>
+  <text x="60" y="46" text-anchor="middle" fill="#1e293b" font-family="Georgia, serif" font-weight="700" font-size="14">J.P. Morgan</text>
+  <line x1="20" y1="56" x2="100" y2="56" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="74" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-weight="600" font-size="12">Healthcare</text>
+  <text x="60" y="90" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-weight="600" font-size="12">Conference</text>
+</svg>

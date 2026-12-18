@@ -1,0 +1,18 @@
+@use './styles/variables' as *;
+@use './styles/mixins' as *;
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  background-color: $color-bg-primary;
+  color: $color-text-primary;
+
+  &__discover {
+    padding-top: $space-12;
+    padding-bottom: $space-4;
+
+    @include mobile {
+      padding-top: $space-6;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f26b5b"/>
+      <stop offset="100%" stop-color="#d64134"/>
+    </linearGradient>
+    <radialGradient id="coal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9f43"/>
+      <stop offset="65%" stop-color="#9e2a2b"/>
+      <stop offset="100%" stop-color="#2b1718"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#bg)"/>
+  <!-- Grill legs -->
+  <path d="M90 155 L74 220 M150 155 L166 220 M120 162 L120 218" stroke="#e4eef7" stroke-width="8" stroke-linecap="round"/>
+  <rect x="85" y="192" width="70" height="8" rx="4" fill="#c9d6e4"/>
+  <!-- Grill bowl -->
+  <path d="M56 105 C56 160 184 160 184 105 Z" fill="#527191"/>
+  <ellipse cx="120" cy="105" rx="64" ry="22" fill="#2c3e50"/>
+  <ellipse cx="120" cy="107" rx="56" ry="17" fill="url(#coal)"/>
+  <!-- Grill grates -->
+  <g stroke="#d7e3ee" stroke-width="2.5" opacity="0.85">
+    <line x1="76" y1="100" x2="164" y2="100"/>
+    <line x1="70" y1="106" x2="170" y2="106"/>
+    <line x1="74" y1="112" x2="166" y2="112"/>
+    <line x1="88" y1="92" x2="88" y2="120"/>
+    <line x1="110" y1="90" x2="110" y2="122"/>
+    <line x1="132" y1="90" x2="132" y2="122"/>
+    <line x1="152" y1="92" x2="152" y2="120"/>
+  </g>
+  <!-- Open lid -->
+  <path d="M62 86 C62 35 178 35 178 86 Z" fill="#7795b5" transform="rotate(-14 120 86)"/>
+  <path d="M108 32 L134 32" stroke="#edf2f7" stroke-width="6" stroke-linecap="round" transform="rotate(-14 120 86)"/>
+  <!-- Side shelf -->
+  <rect x="178" y="96" width="32" height="8" rx="3" fill="#e2ebf3"/>
+  <!-- Smoke curls -->
+  <path d="M102 74 Q94 60 105 46" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M136 70 Q145 55 133 42" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>

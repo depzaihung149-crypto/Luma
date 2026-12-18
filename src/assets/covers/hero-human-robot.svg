@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="hrbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="55%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#422006"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#hrbg)"/>
+  <text x="120" y="38" text-anchor="middle" fill="#1c1917" font-family="Inter, sans-serif" font-weight="800" font-size="20">HUMAN + ROBOT</text>
+  <!-- Handshake silhouette -->
+  <rect x="16" y="54" width="208" height="134" rx="12" fill="#1c1917" opacity="0.88"/>
+  <path d="M36 122 L88 106 L116 124 L106 142 L74 140 L36 148 Z" fill="#a8a29e"/>
+  <path d="M204 114 L150 104 L118 122 L128 142 L162 140 L204 144 Z" fill="#f59e0b"/>
+  <circle cx="118" cy="124" r="14" fill="#fbbf24" opacity="0.9"/>
+  <text x="120" y="216" text-anchor="middle" fill="#fde047" font-family="Inter, sans-serif" font-weight="800" font-size="21" letter-spacing="1">FOR THE WIN</text>
+</svg>
